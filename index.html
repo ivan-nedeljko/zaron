@@ -167,7 +167,7 @@ const finish=(hook,hookP,task,ev)=>({h:'Što nosiš na površinu',html:`<div cla
 const JOB=['Nauči: pročitaj, napravi pet pitanja ili kartica.','Iz glave: odgovori na pitanja bez knjige, pa popuni rupe.','Izmiješaj: zadatke ili pitanja iz svih dijelova rješavaj bez reda.','Proba: kao na ispitu, bez bilježnice. Popravi samo ono što nije išlo.'];
 const CH=[];let SOON='';
 /* pokus s riječima: četiri se samo čitaju, četiri se dohvaćaju iz glave */
-const W=[['acorn',['žir']],['hinge',['šarka','šarnir','baglama','pant']],['raven',['gavran']],['anvil',['nakovanj']],['moth',['moljac','noćni leptir']],['ladle',['kutlača','zaimača','grabilica']],['wick',['stijenj','fitilj']],['badger',['jazavac']]];
+const W=[['acorn',['žir']],['hinge',['šarka','šarnir','baglama','pant']],['raven',['gavran']],['anvil',['nakovanj']],['moth',['moljac','noćni leptir']],['ladle',['kutlača','zaimača','grabilica']],['wick',['fitilj','stijenj']],['badger',['jazavac']]];
 const hit=(v,a)=>a.some(x=>norm(x)===norm(v));
 const experiment=(el,ok)=>{
   const o=shuf([0,1,2,3,4,5,6,7]),R=o.slice(0,4),T=o.slice(4);let Q=[...shuf(o).map(i=>['s',i]),...shuf([...R.map(i=>['r',i]),...T.map(i=>['t',i])]),...shuf([...R.map(i=>['r',i]),...T.map(i=>['t',i])])],p=0;
